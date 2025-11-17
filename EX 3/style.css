@@ -1,0 +1,63 @@
+body{
+    
+    margin: 0;
+    padding: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    
+}
+.pricing-container{
+   
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 50px;
+    gap: 40px;
+    height: 90vh;
+    margin: auto;
+    
+} 
+.pricing-plan{
+    background-color: rgb(228, 222, 210);
+    padding: 30px;
+    border-radius: 12px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+.plan-title{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 2rem;
+    font-weight: 800;
+    padding: 10px;
+    margin-bottom: 10px;
+    
+}
+.plan-price{
+    
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+.plan-features{
+    padding: 0;
+    margin-bottom: 30px;
+    text-align: left;
+    line-height: 1.8;
+    
+}
+.plan-button{
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+.plan-button:hover {
+    opacity: 0.85;
+    background-color: brown;
+}
